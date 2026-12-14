@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/hope-in-black/hope-in-black/blob/22051c3f8b1b5c1803236e0b3cbca3b2bef7150f/Tumblr_l_450037536781723.gif" alt="Image description">
+  <img src="https://github.com/hope-in-black/hope-in-black/blob/5b31eaa77c886caa6226b62e1ff0c7d757a85209/Tumblr_l_450985611227045.jpg" alt="Image description">
 
   
 </p>
