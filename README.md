@@ -9,3 +9,10 @@
 
   
 </p>
+
+<details>
+<summary>$\color{#FF1DBB}{\text{ᥴᥣіᥴk һᥱrᥱ! }}$</summary>
+
+  fiddyy boiii tis still a wip! 
+
+</details>
